@@ -73,7 +73,7 @@ These companies handle data for us under their own terms. We may also share data
 - **Voice recordings and conversations:** 90 days, both at ElevenLabs and in our database. After that they're deleted automatically. Web look-ups and the words quoted in your feedback are removed from our database on the same schedule.
 - **Workouts, machine settings, meals, water and medication records in our database:** until you delete your account or ask us, so your history is there when you want it. We also keep the date, length and cost of each conversation and a one-line summary of each problem report.
 - **Anthropic:** normally up to 30 days. Content flagged for breaking its rules can be kept longer.
-- **PostHog:** up to 7 years.
+- **PostHog:** up to 2 years.
 - **Sentry:** up to 90 days for errors. Some performance records can be kept for up to 13 months.
 - **Feedback on GitHub:** until we remove it.
 - **Backups of our database:** up to 30 days after something is deleted.
