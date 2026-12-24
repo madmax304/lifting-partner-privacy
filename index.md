@@ -1,12 +1,12 @@
 ---
-title: Lifting Partner privacy policy
+title: WAudio privacy policy
 ---
 
-# Lifting Partner privacy policy
+# WAudio privacy policy
 
 Effective December 24, 2026
 
-Lifting Partner is a voice workout partner for iPhone and Apple Watch. It is made by Maxwell Anderson ("we"). Questions and requests: [maxwellanderson33@gmail.com](mailto:maxwellanderson33@gmail.com).
+WAudio (called Lifting Partner in earlier test versions) is a voice workout partner for iPhone and Apple Watch. It is made by Maxwell Anderson ("we"). Questions and requests: [maxwellanderson33@gmail.com](mailto:maxwellanderson33@gmail.com).
 
 ## The short version
 
@@ -112,7 +112,7 @@ Data is encrypted while it travels. Your sign-in is kept in the iPhone's Keychai
 
 ## Children
 
-Lifting Partner is not for anyone under 18. If you think a child has used it, write to us and we'll delete the data.
+WAudio is not for anyone under 18. If you think a child has used it, write to us and we'll delete the data.
 
 ## Changes
 
