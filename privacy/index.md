@@ -35,6 +35,8 @@ WAudio (called Lifting Partner in earlier test versions) is a voice workout part
 
 **Your account, if you make one.** Sign in with Apple gives us an account ID and your email address, or Apple's private relay address if you hide yours. We don't ask for your name.
 
+**If you ask for trainer access.** We store the name and email you give, what you write about who you coach, and the link if you add one. We use them only to answer your request and to send you an invitation. If you don't join, we delete them after 90 days. If you do, they're deleted with your account.
+
 **If you're a trainer.** We store the name, photo, one-line description and bio you add, and the programs you write. Once we've approved your account and you publish a program, anyone with the app can see it with your name, photo, description and bio. Archiving the program takes it out of the app, but people who already joined keep their copy on their phone.
 
 **If you join a trainer's program.** Joining needs an account. We save which program you're in, when you joined, and which of its workouts you've done or skipped and when, so your place is there on any phone you sign in on. We don't tell the trainer that you joined or what you did. Leaving the program or deleting your account deletes your place in it. Workouts you do are saved like any other, with the program's name, and stay in your history when you leave.
