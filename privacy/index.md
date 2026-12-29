@@ -33,7 +33,7 @@ WAudio (called Lifting Partner in earlier test versions) is a voice workout part
 
 **Heart rate zone on Apple Watch.** Your Watch also shows which heart rate zone you're in. On watchOS 27 and later it uses the zones in your Watch's settings. On earlier versions, with your permission, it reads your date of birth from Apple Health to estimate them. Your zones and date of birth are used only on the Watch. They aren't saved by the app, sent to your iPhone, or shared with the partner, us or anyone else.
 
-**Your account, if you make one.** Sign in with Apple gives us an account ID and your email address, or Apple's private relay address if you hide yours. We don't ask for your name.
+**Your account, if you make one.** Sign in with Apple gives us an account ID and your email address, or Apple's private relay address if you hide yours. If you made your account by email on our trainer site, you can also sign in with a code we email you. We don't ask for your name.
 
 **If you ask for trainer access.** We store the name and email you give, what you write about who you coach, and the link if you add one. We use them only to answer your request and to send you an invitation. If you don't join, we delete them after 90 days. If you do, they're deleted with your account.
 
