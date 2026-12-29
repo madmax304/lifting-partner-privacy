@@ -72,6 +72,7 @@ We don't use health data for advertising, marketing or to build profiles for any
 | Anthropic (Claude) | The AI that writes replies, answers web look-ups and finds problems in finished conversations | Conversation text and the details above, look-up questions. Not your audio |
 | Supabase | Database and sign-in | Everything we store: conversations, workouts, machine settings and gym names, meals, water, feedback, look-ups, account |
 | PostHog | Usage statistics | Usage and problems |
+| Resend | Sends our emails to trainers: sign-in codes, invitations and replies to requests | Your email address and the email itself |
 | Sentry | Crash and error reports | Crashes, errors, performance, usage events |
 | GitHub | Our private list of problems to fix | A summary of your feedback, your words, and sometimes a few nearby lines of the conversation |
 | Apple | Sign-in, Health, maps, weather, TestFlight | What those Apple services need. If you send feedback through TestFlight, Apple gives us what you send, including screenshots |
@@ -86,6 +87,7 @@ These companies handle data for us under their own terms. We may also share data
 - **Anthropic:** normally up to 30 days. Content flagged for breaking its rules can be kept longer.
 - **PostHog:** up to 2 years.
 - **Sentry:** up to 90 days for errors. Some performance records can be kept for up to 13 months.
+- **Emails we send, at Resend:** 30 days.
 - **Feedback on GitHub:** until we remove it.
 - **Backups of our database:** up to 30 days after something is deleted.
 
